@@ -7,7 +7,7 @@
     "generate": "tsx src/fetch-customs.ts"
   },
   "devDependencies": {
-    "@types/node": "^24.10.0",
-    "tsx": "^4.19.2"
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15"
   }
 }
