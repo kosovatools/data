@@ -2,7 +2,7 @@
   "meta": {
     "id": "energy_crossborder_daily_v2",
     "title": "Flukset kufitare ditore sipas fqinjëve (ENTSO-E)",
-    "generated_at": "2026-11-05T12:57:03.699Z",
+    "generated_at": "2026-12-05T14:02:32.826Z",
     "updated_at": null,
     "source": "ENTSO-E Transparency Platform",
     "source_urls": [
@@ -11,9 +11,9 @@
     "time": {
       "key": "period",
       "granularity": "daily",
-      "first": "2026-10-01",
-      "last": "2026-10-31",
-      "count": 31
+      "first": "2026-11-01",
+      "last": "2026-11-30",
+      "count": 30
     },
     "fields": [
       {
@@ -60,872 +60,844 @@
   },
   "records": [
     {
-      "period": "2026-10-01",
+      "period": "2026-11-01",
       "neighbor": "al",
-      "import": 24.27,
-      "export": 1777.58,
-      "net": -1753.31
+      "import": 448.56,
+      "export": 466.1,
+      "net": -17.53
     },
     {
-      "period": "2026-10-01",
+      "period": "2026-11-01",
       "neighbor": "me",
-      "import": 0,
-      "export": 10192.4,
-      "net": -10192.4
+      "import": 4137.6,
+      "export": 34.4,
+      "net": 4103.2
     },
     {
-      "period": "2026-10-01",
+      "period": "2026-11-01",
       "neighbor": "mk",
-      "import": 10250.8,
+      "import": 1345.6,
+      "export": 649.6,
+      "net": 696
+    },
+    {
+      "period": "2026-11-01",
+      "neighbor": "rs",
+      "import": 641.45,
+      "export": 778.35,
+      "net": -136.89
+    },
+    {
+      "period": "2026-11-02",
+      "neighbor": "al",
+      "import": 4140.68,
+      "export": 435.08,
+      "net": 3705.6
+    },
+    {
+      "period": "2026-11-02",
+      "neighbor": "me",
+      "import": 3718.8,
       "export": 0,
-      "net": 10250.8
+      "net": 3718.8
     },
     {
-      "period": "2026-10-01",
-      "neighbor": "rs",
-      "import": 143.3,
-      "export": 1283.5,
-      "net": -1140.19
-    },
-    {
-      "period": "2026-10-02",
-      "neighbor": "al",
-      "import": 105.68,
-      "export": 1414,
-      "net": -1308.32
-    },
-    {
-      "period": "2026-10-02",
-      "neighbor": "me",
-      "import": 0,
-      "export": 8746.4,
-      "net": -8746.4
-    },
-    {
-      "period": "2026-10-02",
+      "period": "2026-11-02",
       "neighbor": "mk",
-      "import": 9181.6,
+      "import": 4846.8,
+      "export": 1128.8,
+      "net": 3718
+    },
+    {
+      "period": "2026-11-02",
+      "neighbor": "rs",
+      "import": 1.93,
+      "export": 3957.68,
+      "net": -3955.75
+    },
+    {
+      "period": "2026-11-03",
+      "neighbor": "al",
+      "import": 4602.88,
       "export": 0,
-      "net": 9181.6
+      "net": 4602.88
     },
     {
-      "period": "2026-10-02",
-      "neighbor": "rs",
-      "import": 3.69,
-      "export": 1705.75,
-      "net": -1702.06
-    },
-    {
-      "period": "2026-10-03",
-      "neighbor": "al",
-      "import": 562.95,
-      "export": 779.5,
-      "net": -216.54
-    },
-    {
-      "period": "2026-10-03",
+      "period": "2026-11-03",
       "neighbor": "me",
-      "import": 0,
-      "export": 4630,
-      "net": -4630
-    },
-    {
-      "period": "2026-10-03",
-      "neighbor": "mk",
-      "import": 2355.2,
+      "import": 4246,
       "export": 0,
-      "net": 2355.2
+      "net": 4246
     },
     {
-      "period": "2026-10-03",
-      "neighbor": "rs",
-      "import": 1711.97,
-      "export": 1258.74,
-      "net": 453.23
-    },
-    {
-      "period": "2026-10-04",
-      "neighbor": "al",
-      "import": 555.81,
-      "export": 738.84,
-      "net": -183.04
-    },
-    {
-      "period": "2026-10-04",
-      "neighbor": "me",
-      "import": 132,
-      "export": 3158.8,
-      "net": -3026.8
-    },
-    {
-      "period": "2026-10-04",
+      "period": "2026-11-03",
       "neighbor": "mk",
-      "import": 2553.6,
+      "import": 5036.8,
+      "export": 153.6,
+      "net": 4883.2
+    },
+    {
+      "period": "2026-11-03",
+      "neighbor": "rs",
+      "import": 7.15,
+      "export": 7338.1,
+      "net": -7330.96
+    },
+    {
+      "period": "2026-11-04",
+      "neighbor": "al",
+      "import": 1692.76,
+      "export": 265.8,
+      "net": 1426.96
+    },
+    {
+      "period": "2026-11-04",
+      "neighbor": "me",
+      "import": 3413.2,
+      "export": 32,
+      "net": 3381.2
+    },
+    {
+      "period": "2026-11-04",
+      "neighbor": "mk",
+      "import": 6609.6,
+      "export": 86.8,
+      "net": 6522.8
+    },
+    {
+      "period": "2026-11-04",
+      "neighbor": "rs",
+      "import": 117.49,
+      "export": 3121.41,
+      "net": -3003.92
+    },
+    {
+      "period": "2026-11-05",
+      "neighbor": "al",
+      "import": 3085.03,
+      "export": 39.08,
+      "net": 3045.94
+    },
+    {
+      "period": "2026-11-05",
+      "neighbor": "me",
+      "import": 4754.8,
       "export": 0,
-      "net": 2553.6
+      "net": 4754.8
     },
     {
-      "period": "2026-10-04",
-      "neighbor": "rs",
-      "import": 1422.39,
-      "export": 1271.17,
-      "net": 151.22
-    },
-    {
-      "period": "2026-10-05",
-      "neighbor": "al",
-      "import": 1641.13,
-      "export": 4.3,
-      "net": 1636.83
-    },
-    {
-      "period": "2026-10-05",
-      "neighbor": "me",
-      "import": 292.4,
-      "export": 2601.2,
-      "net": -2308.8
-    },
-    {
-      "period": "2026-10-05",
+      "period": "2026-11-05",
       "neighbor": "mk",
-      "import": 3113.2,
+      "import": 5817.2,
+      "export": 224,
+      "net": 5593.2
+    },
+    {
+      "period": "2026-11-05",
+      "neighbor": "rs",
+      "import": 18.48,
+      "export": 3402.65,
+      "net": -3384.17
+    },
+    {
+      "period": "2026-11-06",
+      "neighbor": "al",
+      "import": 903.58,
+      "export": 144.18,
+      "net": 759.4
+    },
+    {
+      "period": "2026-11-06",
+      "neighbor": "me",
+      "import": 3197.2,
+      "export": 254,
+      "net": 2943.2
+    },
+    {
+      "period": "2026-11-06",
+      "neighbor": "mk",
+      "import": 6669.6,
       "export": 0,
-      "net": 3113.2
+      "net": 6669.6
     },
     {
-      "period": "2026-10-05",
+      "period": "2026-11-06",
       "neighbor": "rs",
-      "import": 2879.95,
-      "export": 2077.83,
-      "net": 802.12
+      "import": 475.69,
+      "export": 2589.77,
+      "net": -2114.07
     },
     {
-      "period": "2026-10-06",
+      "period": "2026-11-07",
       "neighbor": "al",
-      "import": 2086.4,
-      "export": 18.91,
-      "net": 2067.48
+      "import": 706.32,
+      "export": 998.8,
+      "net": -292.48
     },
     {
-      "period": "2026-10-06",
+      "period": "2026-11-07",
       "neighbor": "me",
-      "import": 512.8,
-      "export": 2343.2,
-      "net": -1830.4
+      "import": 1514.8,
+      "export": 2393.6,
+      "net": -878.8
     },
     {
-      "period": "2026-10-06",
+      "period": "2026-11-07",
       "neighbor": "mk",
-      "import": 1790.4,
+      "import": 9844.4,
       "export": 0,
-      "net": 1790.4
+      "net": 9844.4
     },
     {
-      "period": "2026-10-06",
+      "period": "2026-11-07",
       "neighbor": "rs",
-      "import": 2863.93,
-      "export": 1733.42,
-      "net": 1130.51
+      "import": 784.25,
+      "export": 723.23,
+      "net": 61.01
     },
     {
-      "period": "2026-10-07",
+      "period": "2026-11-08",
       "neighbor": "al",
-      "import": 1693.46,
-      "export": 135.32,
-      "net": 1558.14
+      "import": 972.33,
+      "export": 591.44,
+      "net": 380.9
     },
     {
-      "period": "2026-10-07",
+      "period": "2026-11-08",
       "neighbor": "me",
-      "import": 414,
-      "export": 2046.4,
-      "net": -1632.4
+      "import": 2278.4,
+      "export": 1569.6,
+      "net": 708.8
     },
     {
-      "period": "2026-10-07",
+      "period": "2026-11-08",
       "neighbor": "mk",
-      "import": 1153.6,
-      "export": 249.2,
-      "net": 904.4
+      "import": 6124,
+      "export": 60.8,
+      "net": 6063.2
     },
     {
-      "period": "2026-10-07",
+      "period": "2026-11-08",
       "neighbor": "rs",
-      "import": 2188.31,
-      "export": 1080.84,
-      "net": 1107.47
+      "import": 1734.66,
+      "export": 946.7,
+      "net": 787.96
     },
     {
-      "period": "2026-10-08",
+      "period": "2026-11-09",
       "neighbor": "al",
-      "import": 46.82,
-      "export": 639.11,
-      "net": -592.28
-    },
-    {
-      "period": "2026-10-08",
-      "neighbor": "me",
-      "import": 112,
-      "export": 2458.4,
-      "net": -2346.4
-    },
-    {
-      "period": "2026-10-08",
-      "neighbor": "mk",
-      "import": 1602.8,
-      "export": 396,
-      "net": 1206.8
-    },
-    {
-      "period": "2026-10-08",
-      "neighbor": "rs",
-      "import": 1561.79,
-      "export": 386,
-      "net": 1175.79
-    },
-    {
-      "period": "2026-10-09",
-      "neighbor": "al",
-      "import": 2109.42,
-      "export": 318.74,
-      "net": 1790.67
-    },
-    {
-      "period": "2026-10-09",
-      "neighbor": "me",
-      "import": 1103.2,
-      "export": 788.4,
-      "net": 314.8
-    },
-    {
-      "period": "2026-10-09",
-      "neighbor": "mk",
-      "import": 1874,
-      "export": 34.8,
-      "net": 1839.2
-    },
-    {
-      "period": "2026-10-09",
-      "neighbor": "rs",
-      "import": 805.88,
-      "export": 1943.42,
-      "net": -1137.53
-    },
-    {
-      "period": "2026-10-10",
-      "neighbor": "al",
-      "import": 1543.18,
-      "export": 246.57,
-      "net": 1296.61
-    },
-    {
-      "period": "2026-10-10",
-      "neighbor": "me",
-      "import": 470.4,
-      "export": 1488.4,
-      "net": -1018
-    },
-    {
-      "period": "2026-10-10",
-      "neighbor": "mk",
-      "import": 1757.6,
-      "export": 106.4,
-      "net": 1651.2
-    },
-    {
-      "period": "2026-10-10",
-      "neighbor": "rs",
-      "import": 2066.47,
-      "export": 467.96,
-      "net": 1598.51
-    },
-    {
-      "period": "2026-10-11",
-      "neighbor": "al",
-      "import": 1121.31,
-      "export": 449.78,
-      "net": 671.53
-    },
-    {
-      "period": "2026-10-11",
-      "neighbor": "me",
-      "import": 1697.6,
-      "export": 1315.6,
-      "net": 382
-    },
-    {
-      "period": "2026-10-11",
-      "neighbor": "mk",
-      "import": 4442.4,
-      "export": 1100,
-      "net": 3342.4
-    },
-    {
-      "period": "2026-10-11",
-      "neighbor": "rs",
-      "import": 569.21,
-      "export": 1834.56,
-      "net": -1265.34
-    },
-    {
-      "period": "2026-10-12",
-      "neighbor": "al",
-      "import": 2523.47,
-      "export": 25.94,
-      "net": 2497.54
-    },
-    {
-      "period": "2026-10-12",
-      "neighbor": "me",
-      "import": 1761.6,
-      "export": 643.2,
-      "net": 1118.4
-    },
-    {
-      "period": "2026-10-12",
-      "neighbor": "mk",
-      "import": 2912.8,
-      "export": 579.2,
-      "net": 2333.6
-    },
-    {
-      "period": "2026-10-12",
-      "neighbor": "rs",
-      "import": 9.78,
-      "export": 4587.12,
-      "net": -4577.33
-    },
-    {
-      "period": "2026-10-13",
-      "neighbor": "al",
-      "import": 3064.92,
-      "export": 246.8,
-      "net": 2818.12
-    },
-    {
-      "period": "2026-10-13",
-      "neighbor": "me",
-      "import": 2292.8,
-      "export": 1769.2,
-      "net": 523.6
-    },
-    {
-      "period": "2026-10-13",
-      "neighbor": "mk",
-      "import": 3696,
-      "export": 1228.8,
-      "net": 2467.2
-    },
-    {
-      "period": "2026-10-13",
-      "neighbor": "rs",
-      "import": 0,
-      "export": 4877.63,
-      "net": -4877.62
-    },
-    {
-      "period": "2026-10-14",
-      "neighbor": "al",
-      "import": 1143.22,
-      "export": 877.38,
-      "net": 265.84
-    },
-    {
-      "period": "2026-10-14",
-      "neighbor": "me",
-      "import": 87.2,
-      "export": 3307.2,
-      "net": -3220
-    },
-    {
-      "period": "2026-10-14",
-      "neighbor": "mk",
-      "import": 9450.8,
+      "import": 5730.51,
       "export": 0,
-      "net": 9450.8
+      "net": 5730.51
     },
     {
-      "period": "2026-10-14",
-      "neighbor": "rs",
-      "import": 0,
-      "export": 5403.87,
-      "net": -5403.87
-    },
-    {
-      "period": "2026-10-15",
-      "neighbor": "al",
-      "import": 1951.38,
-      "export": 320.52,
-      "net": 1630.86
-    },
-    {
-      "period": "2026-10-15",
+      "period": "2026-11-09",
       "neighbor": "me",
-      "import": 308.4,
-      "export": 1192.4,
-      "net": -884
-    },
-    {
-      "period": "2026-10-15",
-      "neighbor": "mk",
-      "import": 8680.4,
+      "import": 5810.8,
       "export": 0,
-      "net": 8680.4
+      "net": 5810.8
     },
     {
-      "period": "2026-10-15",
+      "period": "2026-11-09",
+      "neighbor": "mk",
+      "import": 2524,
+      "export": 935.6,
+      "net": 1588.4
+    },
+    {
+      "period": "2026-11-09",
       "neighbor": "rs",
       "import": 0,
-      "export": 5366.01,
-      "net": -5366.01
+      "export": 4600.11,
+      "net": -4600.11
     },
     {
-      "period": "2026-10-16",
+      "period": "2026-11-10",
       "neighbor": "al",
-      "import": 1611.88,
-      "export": 161.02,
-      "net": 1450.86
-    },
-    {
-      "period": "2026-10-16",
-      "neighbor": "me",
-      "import": 784.8,
-      "export": 502,
-      "net": 282.8
-    },
-    {
-      "period": "2026-10-16",
-      "neighbor": "mk",
-      "import": 6329.2,
+      "import": 4960.86,
       "export": 0,
-      "net": 6329.2
+      "net": 4960.86
     },
     {
-      "period": "2026-10-16",
-      "neighbor": "rs",
-      "import": 0,
-      "export": 4914.38,
-      "net": -4914.38
-    },
-    {
-      "period": "2026-10-17",
-      "neighbor": "al",
-      "import": 2351.87,
-      "export": 229.46,
-      "net": 2122.41
-    },
-    {
-      "period": "2026-10-17",
+      "period": "2026-11-10",
       "neighbor": "me",
-      "import": 1144.4,
-      "export": 783.6,
-      "net": 360.8
-    },
-    {
-      "period": "2026-10-17",
-      "neighbor": "mk",
-      "import": 7397.6,
+      "import": 5809.6,
       "export": 0,
-      "net": 7397.6
+      "net": 5809.6
     },
     {
-      "period": "2026-10-17",
+      "period": "2026-11-10",
+      "neighbor": "mk",
+      "import": 3135.2,
+      "export": 1584.8,
+      "net": 1550.4
+    },
+    {
+      "period": "2026-11-10",
       "neighbor": "rs",
       "import": 0,
-      "export": 4506.44,
-      "net": -4506.44
+      "export": 6964.43,
+      "net": -6964.43
     },
     {
-      "period": "2026-10-18",
+      "period": "2026-11-11",
       "neighbor": "al",
-      "import": 149.96,
-      "export": 865.98,
-      "net": -716.02
+      "import": 3784.96,
+      "export": 0,
+      "net": 3784.96
     },
     {
-      "period": "2026-10-18",
+      "period": "2026-11-11",
       "neighbor": "me",
-      "import": 387.6,
-      "export": 2923.6,
-      "net": -2536
+      "import": 4464.4,
+      "export": 0,
+      "net": 4464.4
     },
     {
-      "period": "2026-10-18",
+      "period": "2026-11-11",
       "neighbor": "mk",
-      "import": 7704.4,
-      "export": 83.2,
-      "net": 7621.2
+      "import": 3834.8,
+      "export": 357.2,
+      "net": 3477.6
     },
     {
-      "period": "2026-10-18",
-      "neighbor": "rs",
-      "import": 264.8,
-      "export": 2433.67,
-      "net": -2168.87
-    },
-    {
-      "period": "2026-10-19",
-      "neighbor": "al",
-      "import": 895.92,
-      "export": 1476.72,
-      "net": -580.8
-    },
-    {
-      "period": "2026-10-19",
-      "neighbor": "me",
-      "import": 1902,
-      "export": 328.4,
-      "net": 1573.6
-    },
-    {
-      "period": "2026-10-19",
-      "neighbor": "mk",
-      "import": 6259.2,
-      "export": 604,
-      "net": 5655.2
-    },
-    {
-      "period": "2026-10-19",
+      "period": "2026-11-11",
       "neighbor": "rs",
       "import": 0,
-      "export": 5409.26,
-      "net": -5409.26
+      "export": 7548.43,
+      "net": -7548.43
     },
     {
-      "period": "2026-10-20",
+      "period": "2026-11-12",
       "neighbor": "al",
-      "import": 950.46,
-      "export": 861.24,
-      "net": 89.22
+      "import": 2180.74,
+      "export": 16.95,
+      "net": 2163.79
     },
     {
-      "period": "2026-10-20",
+      "period": "2026-11-12",
       "neighbor": "me",
-      "import": 1880.8,
-      "export": 48.8,
-      "net": 1832
+      "import": 2025.2,
+      "export": 414,
+      "net": 1611.2
     },
     {
-      "period": "2026-10-20",
+      "period": "2026-11-12",
       "neighbor": "mk",
-      "import": 6083.6,
-      "export": 874.4,
-      "net": 5209.2
+      "import": 5570.4,
+      "export": 584,
+      "net": 4986.4
     },
     {
-      "period": "2026-10-20",
+      "period": "2026-11-12",
       "neighbor": "rs",
       "import": 0,
-      "export": 6496.21,
-      "net": -6496.21
+      "export": 6544.37,
+      "net": -6544.37
     },
     {
-      "period": "2026-10-21",
+      "period": "2026-11-13",
       "neighbor": "al",
-      "import": 436.63,
-      "export": 2355.22,
-      "net": -1918.59
+      "import": 316.04,
+      "export": 445.02,
+      "net": -128.98
     },
     {
-      "period": "2026-10-21",
+      "period": "2026-11-13",
       "neighbor": "me",
-      "import": 1573.2,
-      "export": 168.4,
-      "net": 1404.8
+      "import": 280.4,
+      "export": 4610.8,
+      "net": -4330.4
     },
     {
-      "period": "2026-10-21",
+      "period": "2026-11-13",
       "neighbor": "mk",
-      "import": 4367.2,
-      "export": 1215.2,
-      "net": 3152
+      "import": 9117.2,
+      "export": 116,
+      "net": 9001.2
     },
     {
-      "period": "2026-10-21",
+      "period": "2026-11-13",
       "neighbor": "rs",
       "import": 0,
-      "export": 3288.13,
-      "net": -3288.13
+      "export": 4522.71,
+      "net": -4522.71
     },
     {
-      "period": "2026-10-22",
+      "period": "2026-11-14",
       "neighbor": "al",
-      "import": 963.05,
-      "export": 1159.89,
-      "net": -196.84
+      "import": 2512.16,
+      "export": 146.12,
+      "net": 2366.04
     },
     {
-      "period": "2026-10-22",
+      "period": "2026-11-14",
       "neighbor": "me",
-      "import": 1400,
-      "export": 816.4,
-      "net": 583.6
+      "import": 1047.2,
+      "export": 1207.6,
+      "net": -160.4
     },
     {
-      "period": "2026-10-22",
+      "period": "2026-11-14",
       "neighbor": "mk",
-      "import": 5872.8,
-      "export": 340.4,
-      "net": 5532.4
+      "import": 3570.4,
+      "export": 358.8,
+      "net": 3211.6
     },
     {
-      "period": "2026-10-22",
+      "period": "2026-11-14",
+      "neighbor": "rs",
+      "import": 985.34,
+      "export": 2910.02,
+      "net": -1924.68
+    },
+    {
+      "period": "2026-11-15",
+      "neighbor": "al",
+      "import": 547.3,
+      "export": 1062.34,
+      "net": -515.04
+    },
+    {
+      "period": "2026-11-15",
+      "neighbor": "me",
+      "import": 2173.6,
+      "export": 0,
+      "net": 2173.6
+    },
+    {
+      "period": "2026-11-15",
+      "neighbor": "mk",
+      "import": 50,
+      "export": 4466.4,
+      "net": -4416.4
+    },
+    {
+      "period": "2026-11-15",
+      "neighbor": "rs",
+      "import": 5055.4,
+      "export": 63.12,
+      "net": 4992.28
+    },
+    {
+      "period": "2026-11-16",
+      "neighbor": "al",
+      "import": 5818.36,
+      "export": 0,
+      "net": 5818.36
+    },
+    {
+      "period": "2026-11-16",
+      "neighbor": "me",
+      "import": 2385.2,
+      "export": 483.6,
+      "net": 1901.6
+    },
+    {
+      "period": "2026-11-16",
+      "neighbor": "mk",
+      "import": 3296,
+      "export": 2391.2,
+      "net": 904.8
+    },
+    {
+      "period": "2026-11-16",
       "neighbor": "rs",
       "import": 0,
-      "export": 6965.64,
-      "net": -6965.64
+      "export": 5780.05,
+      "net": -5780.05
     },
     {
-      "period": "2026-10-23",
+      "period": "2026-11-17",
       "neighbor": "al",
-      "import": 124.9,
-      "export": 1354.08,
-      "net": -1229.18
+      "import": 5183.28,
+      "export": 0,
+      "net": 5183.28
     },
     {
-      "period": "2026-10-23",
+      "period": "2026-11-17",
       "neighbor": "me",
-      "import": 1359.6,
-      "export": 954.8,
-      "net": 404.8
+      "import": 228,
+      "export": 1906.8,
+      "net": -1678.8
     },
     {
-      "period": "2026-10-23",
+      "period": "2026-11-17",
       "neighbor": "mk",
-      "import": 4161.6,
-      "export": 182,
-      "net": 3979.6
+      "import": 4987.2,
+      "export": 143.2,
+      "net": 4844
     },
     {
-      "period": "2026-10-23",
+      "period": "2026-11-17",
       "neighbor": "rs",
-      "import": 1357.45,
-      "export": 2825.46,
-      "net": -1468.01
+      "import": 0,
+      "export": 8282.88,
+      "net": -8282.88
     },
     {
-      "period": "2026-10-24",
+      "period": "2026-11-18",
       "neighbor": "al",
-      "import": 1437.12,
-      "export": 389.2,
-      "net": 1047.93
+      "import": 4378.08,
+      "export": 0,
+      "net": 4378.08
     },
     {
-      "period": "2026-10-24",
+      "period": "2026-11-18",
       "neighbor": "me",
-      "import": 1610,
-      "export": 471.2,
-      "net": 1138.8
+      "import": 60.8,
+      "export": 1825.2,
+      "net": -1764.4
     },
     {
-      "period": "2026-10-24",
+      "period": "2026-11-18",
       "neighbor": "mk",
-      "import": 4916.4,
-      "export": 264,
-      "net": 4652.4
+      "import": 3270.4,
+      "export": 572.4,
+      "net": 2698
     },
     {
-      "period": "2026-10-24",
+      "period": "2026-11-18",
       "neighbor": "rs",
-      "import": 1215.36,
-      "export": 649.77,
-      "net": 565.59
+      "import": 0,
+      "export": 5928.19,
+      "net": -5928.19
     },
     {
-      "period": "2026-10-25",
+      "period": "2026-11-19",
       "neighbor": "al",
-      "import": 2071.37,
-      "export": 99.02,
-      "net": 1972.34
+      "import": 3957.49,
+      "export": 0,
+      "net": 3957.49
     },
     {
-      "period": "2026-10-25",
+      "period": "2026-11-19",
       "neighbor": "me",
-      "import": 1894,
+      "import": 1.6,
+      "export": 3667.2,
+      "net": -3665.6
+    },
+    {
+      "period": "2026-11-19",
+      "neighbor": "mk",
+      "import": 4757.2,
       "export": 119.6,
-      "net": 1774.4
+      "net": 4637.6
     },
     {
-      "period": "2026-10-25",
-      "neighbor": "mk",
-      "import": 4734.8,
-      "export": 83.6,
-      "net": 4651.2
-    },
-    {
-      "period": "2026-10-25",
-      "neighbor": "rs",
-      "import": 1894.58,
-      "export": 145.28,
-      "net": 1749.3
-    },
-    {
-      "period": "2026-10-26",
-      "neighbor": "al",
-      "import": 3489.37,
-      "export": 0,
-      "net": 3489.37
-    },
-    {
-      "period": "2026-10-26",
-      "neighbor": "me",
-      "import": 4399.2,
-      "export": 0,
-      "net": 4399.2
-    },
-    {
-      "period": "2026-10-26",
-      "neighbor": "mk",
-      "import": 3544,
-      "export": 116.8,
-      "net": 3427.2
-    },
-    {
-      "period": "2026-10-26",
-      "neighbor": "rs",
-      "import": 89.11,
-      "export": 3998.5,
-      "net": -3909.39
-    },
-    {
-      "period": "2026-10-27",
-      "neighbor": "al",
-      "import": 3051.03,
-      "export": 30.18,
-      "net": 3020.84
-    },
-    {
-      "period": "2026-10-27",
-      "neighbor": "me",
-      "import": 2395.2,
-      "export": 381.2,
-      "net": 2014
-    },
-    {
-      "period": "2026-10-27",
-      "neighbor": "mk",
-      "import": 6036,
-      "export": 0,
-      "net": 6036
-    },
-    {
-      "period": "2026-10-27",
-      "neighbor": "rs",
-      "import": 95.39,
-      "export": 3742.43,
-      "net": -3647.04
-    },
-    {
-      "period": "2026-10-28",
-      "neighbor": "al",
-      "import": 3795.36,
-      "export": 0,
-      "net": 3795.36
-    },
-    {
-      "period": "2026-10-28",
-      "neighbor": "me",
-      "import": 3140,
-      "export": 62.4,
-      "net": 3077.6
-    },
-    {
-      "period": "2026-10-28",
-      "neighbor": "mk",
-      "import": 6470.8,
-      "export": 0,
-      "net": 6470.8
-    },
-    {
-      "period": "2026-10-28",
+      "period": "2026-11-19",
       "neighbor": "rs",
       "import": 0,
-      "export": 6150.55,
-      "net": -6150.55
+      "export": 6063.86,
+      "net": -6063.86
     },
     {
-      "period": "2026-10-29",
+      "period": "2026-11-20",
       "neighbor": "al",
-      "import": 2696.68,
+      "import": 2851.7,
       "export": 0,
-      "net": 2696.68
+      "net": 2851.7
     },
     {
-      "period": "2026-10-29",
+      "period": "2026-11-20",
       "neighbor": "me",
-      "import": 4111.6,
-      "export": 0,
-      "net": 4111.6
+      "import": 0,
+      "export": 4802.8,
+      "net": -4802.8
     },
     {
-      "period": "2026-10-29",
+      "period": "2026-11-20",
       "neighbor": "mk",
-      "import": 5561.6,
+      "import": 4982.8,
       "export": 0,
-      "net": 5561.6
+      "net": 4982.8
     },
     {
-      "period": "2026-10-29",
+      "period": "2026-11-20",
       "neighbor": "rs",
       "import": 0,
-      "export": 6487.43,
-      "net": -6487.43
+      "export": 5070.79,
+      "net": -5070.78
     },
     {
-      "period": "2026-10-30",
+      "period": "2026-11-21",
       "neighbor": "al",
-      "import": 3023.74,
-      "export": 43.46,
-      "net": 2980.28
+      "import": 1853.25,
+      "export": 272.3,
+      "net": 1580.94
     },
     {
-      "period": "2026-10-30",
+      "period": "2026-11-21",
       "neighbor": "me",
-      "import": 5481.6,
-      "export": 260,
-      "net": 5221.6
+      "import": 0,
+      "export": 3643.2,
+      "net": -3643.2
     },
     {
-      "period": "2026-10-30",
+      "period": "2026-11-21",
       "neighbor": "mk",
-      "import": 2648,
-      "export": 260,
-      "net": 2388
+      "import": 4310.4,
+      "export": 24.4,
+      "net": 4286
     },
     {
-      "period": "2026-10-30",
+      "period": "2026-11-21",
+      "neighbor": "rs",
+      "import": 1038.12,
+      "export": 3393.53,
+      "net": -2355.41
+    },
+    {
+      "period": "2026-11-22",
+      "neighbor": "al",
+      "import": 3535.47,
+      "export": 0,
+      "net": 3535.47
+    },
+    {
+      "period": "2026-11-22",
+      "neighbor": "me",
+      "import": 0,
+      "export": 3942.8,
+      "net": -3942.8
+    },
+    {
+      "period": "2026-11-22",
+      "neighbor": "mk",
+      "import": 5015.2,
+      "export": 854,
+      "net": 4161.2
+    },
+    {
+      "period": "2026-11-22",
+      "neighbor": "rs",
+      "import": 2.56,
+      "export": 3947.29,
+      "net": -3944.73
+    },
+    {
+      "period": "2026-11-23",
+      "neighbor": "al",
+      "import": 6004.31,
+      "export": 0,
+      "net": 6004.31
+    },
+    {
+      "period": "2026-11-23",
+      "neighbor": "me",
+      "import": 0,
+      "export": 1777.2,
+      "net": -1777.2
+    },
+    {
+      "period": "2026-11-23",
+      "neighbor": "mk",
+      "import": 4125.6,
+      "export": 88.8,
+      "net": 4036.8
+    },
+    {
+      "period": "2026-11-23",
       "neighbor": "rs",
       "import": 0,
-      "export": 3899.63,
-      "net": -3899.63
+      "export": 6039.8,
+      "net": -6039.8
     },
     {
-      "period": "2026-10-31",
+      "period": "2026-11-24",
       "neighbor": "al",
-      "import": 2689.1,
-      "export": 159.6,
-      "net": 2529.5
-    },
-    {
-      "period": "2026-10-31",
-      "neighbor": "me",
-      "import": 5966.4,
+      "import": 6610.2,
       "export": 0,
-      "net": 5966.4
+      "net": 6610.2
     },
     {
-      "period": "2026-10-31",
+      "period": "2026-11-24",
+      "neighbor": "me",
+      "import": 1296,
+      "export": 1396,
+      "net": -100
+    },
+    {
+      "period": "2026-11-24",
       "neighbor": "mk",
-      "import": 978,
-      "export": 814.4,
-      "net": 163.6
+      "import": 3414.4,
+      "export": 756.4,
+      "net": 2658
     },
     {
-      "period": "2026-10-31",
+      "period": "2026-11-24",
       "neighbor": "rs",
-      "import": 2.13,
-      "export": 2205.03,
-      "net": -2202.9
+      "import": 475.31,
+      "export": 3586.38,
+      "net": -3111.07
+    },
+    {
+      "period": "2026-11-25",
+      "neighbor": "al",
+      "import": 8820.55,
+      "export": 0,
+      "net": 8820.55
+    },
+    {
+      "period": "2026-11-25",
+      "neighbor": "me",
+      "import": 4183.2,
+      "export": 259.6,
+      "net": 3923.6
+    },
+    {
+      "period": "2026-11-25",
+      "neighbor": "mk",
+      "import": 1758,
+      "export": 2131.6,
+      "net": -373.6
+    },
+    {
+      "period": "2026-11-25",
+      "neighbor": "rs",
+      "import": 0,
+      "export": 5239.86,
+      "net": -5239.86
+    },
+    {
+      "period": "2026-11-26",
+      "neighbor": "al",
+      "import": 9595.03,
+      "export": 0,
+      "net": 9595.03
+    },
+    {
+      "period": "2026-11-26",
+      "neighbor": "me",
+      "import": 3120.8,
+      "export": 0,
+      "net": 3120.8
+    },
+    {
+      "period": "2026-11-26",
+      "neighbor": "mk",
+      "import": 2595.6,
+      "export": 1972.4,
+      "net": 623.2
+    },
+    {
+      "period": "2026-11-26",
+      "neighbor": "rs",
+      "import": 0,
+      "export": 8851.97,
+      "net": -8851.97
+    },
+    {
+      "period": "2026-11-27",
+      "neighbor": "al",
+      "import": 8329.16,
+      "export": 0,
+      "net": 8329.16
+    },
+    {
+      "period": "2026-11-27",
+      "neighbor": "me",
+      "import": 4578.4,
+      "export": 42.4,
+      "net": 4536
+    },
+    {
+      "period": "2026-11-27",
+      "neighbor": "mk",
+      "import": 1344.4,
+      "export": 1396,
+      "net": -51.6
+    },
+    {
+      "period": "2026-11-27",
+      "neighbor": "rs",
+      "import": 0,
+      "export": 7936.54,
+      "net": -7936.54
+    },
+    {
+      "period": "2026-11-28",
+      "neighbor": "al",
+      "import": 5168.38,
+      "export": 0,
+      "net": 5168.38
+    },
+    {
+      "period": "2026-11-28",
+      "neighbor": "me",
+      "import": 1149.6,
+      "export": 765.6,
+      "net": 384
+    },
+    {
+      "period": "2026-11-28",
+      "neighbor": "mk",
+      "import": 1917.2,
+      "export": 172,
+      "net": 1745.2
+    },
+    {
+      "period": "2026-11-28",
+      "neighbor": "rs",
+      "import": 116.62,
+      "export": 3189.28,
+      "net": -3072.67
+    },
+    {
+      "period": "2026-11-29",
+      "neighbor": "al",
+      "import": 5485.52,
+      "export": 0,
+      "net": 5485.52
+    },
+    {
+      "period": "2026-11-29",
+      "neighbor": "me",
+      "import": 381.2,
+      "export": 2027.2,
+      "net": -1646
+    },
+    {
+      "period": "2026-11-29",
+      "neighbor": "mk",
+      "import": 4920.4,
+      "export": 326,
+      "net": 4594.4
+    },
+    {
+      "period": "2026-11-29",
+      "neighbor": "rs",
+      "import": 43.15,
+      "export": 2367.38,
+      "net": -2324.24
+    },
+    {
+      "period": "2026-11-30",
+      "neighbor": "al",
+      "import": 7997.44,
+      "export": 0,
+      "net": 7997.44
+    },
+    {
+      "period": "2026-11-30",
+      "neighbor": "me",
+      "import": 2529.2,
+      "export": 144.4,
+      "net": 2384.8
+    },
+    {
+      "period": "2026-11-30",
+      "neighbor": "mk",
+      "import": 3003.6,
+      "export": 66.4,
+      "net": 2937.2
+    },
+    {
+      "period": "2026-11-30",
+      "neighbor": "rs",
+      "import": 0,
+      "export": 3650.47,
+      "net": -3650.47
     }
   ]
 }

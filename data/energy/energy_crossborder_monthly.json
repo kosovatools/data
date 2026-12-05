@@ -2,7 +2,7 @@
   "meta": {
     "id": "energy_crossborder_monthly",
     "title": "Flukset kufitare mujore (ENTSO-E)",
-    "generated_at": "2026-11-05T12:57:03.696Z",
+    "generated_at": "2026-12-05T14:02:32.823Z",
     "updated_at": null,
     "source": "ENTSO-E Transparency Platform",
     "source_urls": [
@@ -12,8 +12,8 @@
       "key": "period",
       "granularity": "monthly",
       "first": "2023-11",
-      "last": "2026-10",
-      "count": 36
+      "last": "2026-11",
+      "count": 37
     },
     "fields": [
       {
@@ -1214,6 +1214,38 @@
       "import": 21145.49,
       "export": 99395.62,
       "net": -78250.13,
+      "has_data": true
+    },
+    {
+      "period": "2026-11",
+      "neighbor": "al",
+      "import": 122172.94,
+      "export": 4883.2,
+      "net": 117289.73,
+      "has_data": true
+    },
+    {
+      "period": "2026-11",
+      "neighbor": "me",
+      "import": 68786,
+      "export": 37200,
+      "net": 31586,
+      "has_data": true
+    },
+    {
+      "period": "2026-11",
+      "neighbor": "mk",
+      "import": 127794.4,
+      "export": 21720.8,
+      "net": 106073.6,
+      "has_data": true
+    },
+    {
+      "period": "2026-11",
+      "neighbor": "rs",
+      "import": 11497.6,
+      "export": 135339.33,
+      "net": -123841.74,
       "has_data": true
     }
   ]
