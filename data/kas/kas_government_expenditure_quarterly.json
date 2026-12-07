@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "quarterly",
       "first": "2016-Q4",
-      "last": "2026-Q2",
-      "count": 39
+      "last": "2026-Q3",
+      "count": 40
     },
     "fields": [
       {
@@ -70,7 +70,7 @@
       "Vlerat burimore duken të raportuara në milion EUR; këtu janë shkallëzuar në EUR."
     ],
     "id": "kas_government_expenditure_quarterly",
-    "generated_at": "2026-09-02T08:17:11.696Z",
+    "generated_at": "2026-12-07T14:31:43.739Z",
     "title": null
   },
   "records": [
@@ -2013,6 +2013,56 @@
       "period": "2026-Q2",
       "category": "p5_formimi_i_kapitalit_bruto",
       "amount_eur": 118800000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "d1_kompensimi_i_punetoreve",
+      "amount_eur": 239000000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "d3_subvencionet",
+      "amount_eur": 32400000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "d4_te_ardhurat_nga_prona_te_pagueshme",
+      "amount_eur": 12600000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "d6_kontributet_sociale_dhe_perfitimet",
+      "amount_eur": 274500000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "d6_transfertat_e_tjera_aktuale",
+      "amount_eur": 33200000.000000004
+    },
+    {
+      "period": "2026-Q3",
+      "category": "d7_transfertat_kapitale",
+      "amount_eur": 500000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "f_aktivet_dhe_detyrimet_financiare",
+      "amount_eur": 17900000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "np_posedimi_i_aktiveve_jo_prodhuese",
+      "amount_eur": 7100000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "p2_konsumi_i_ndermjetem",
+      "amount_eur": 112900000
+    },
+    {
+      "period": "2026-Q3",
+      "category": "p5_formimi_i_kapitalit_bruto",
+      "amount_eur": 115200000
     }
   ]
 }
