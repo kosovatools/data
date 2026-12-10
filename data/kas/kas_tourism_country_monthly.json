@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "monthly",
       "first": "2021-01",
-      "last": "2026-09",
-      "count": 69
+      "last": "2026-10",
+      "count": 70
     },
     "fields": [
       {
@@ -118,7 +118,7 @@
     ],
     "notes": [],
     "id": "kas_tourism_country_monthly",
-    "generated_at": "2026-11-13T11:46:07.491Z",
+    "generated_at": "2026-12-10T19:06:13.577Z",
     "title": null
   },
   "records": [
@@ -8815,6 +8815,132 @@
       "country": "21",
       "visitors": 10258,
       "nights": 24894
+    },
+    {
+      "period": "2026-10",
+      "country": "1",
+      "visitors": 1253,
+      "nights": 2033
+    },
+    {
+      "period": "2026-10",
+      "country": "2",
+      "visitors": 594,
+      "nights": 1017
+    },
+    {
+      "period": "2026-10",
+      "country": "3",
+      "visitors": 647,
+      "nights": 919
+    },
+    {
+      "period": "2026-10",
+      "country": "4",
+      "visitors": 1071,
+      "nights": 1695
+    },
+    {
+      "period": "2026-10",
+      "country": "5",
+      "visitors": 965,
+      "nights": 1531
+    },
+    {
+      "period": "2026-10",
+      "country": "6",
+      "visitors": 4718,
+      "nights": 8197
+    },
+    {
+      "period": "2026-10",
+      "country": "7",
+      "visitors": 535,
+      "nights": 866
+    },
+    {
+      "period": "2026-10",
+      "country": "8",
+      "visitors": 606,
+      "nights": 1132
+    },
+    {
+      "period": "2026-10",
+      "country": "9",
+      "visitors": 1361,
+      "nights": 2207
+    },
+    {
+      "period": "2026-10",
+      "country": "10",
+      "visitors": 1122,
+      "nights": 2995
+    },
+    {
+      "period": "2026-10",
+      "country": "11",
+      "visitors": 939,
+      "nights": 2530
+    },
+    {
+      "period": "2026-10",
+      "country": "12",
+      "visitors": 2160,
+      "nights": 5572
+    },
+    {
+      "period": "2026-10",
+      "country": "13",
+      "visitors": 288,
+      "nights": 530
+    },
+    {
+      "period": "2026-10",
+      "country": "14",
+      "visitors": 1517,
+      "nights": 3404
+    },
+    {
+      "period": "2026-10",
+      "country": "15",
+      "visitors": 1032,
+      "nights": 1801
+    },
+    {
+      "period": "2026-10",
+      "country": "16",
+      "visitors": 8415,
+      "nights": 16364
+    },
+    {
+      "period": "2026-10",
+      "country": "17",
+      "visitors": 353,
+      "nights": 723
+    },
+    {
+      "period": "2026-10",
+      "country": "18",
+      "visitors": 623,
+      "nights": 966
+    },
+    {
+      "period": "2026-10",
+      "country": "19",
+      "visitors": 2758,
+      "nights": 4409
+    },
+    {
+      "period": "2026-10",
+      "country": "20",
+      "visitors": 3270,
+      "nights": 5159
+    },
+    {
+      "period": "2026-10",
+      "country": "21",
+      "visitors": 8401,
+      "nights": 20053
     }
   ]
 }

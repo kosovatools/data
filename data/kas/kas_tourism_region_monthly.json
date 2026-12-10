@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "monthly",
       "first": "2021-01",
-      "last": "2026-09",
-      "count": 69
+      "last": "2026-10",
+      "count": 70
     },
     "fields": [
       {
@@ -76,7 +76,7 @@
     ],
     "notes": [],
     "id": "kas_tourism_region_monthly",
-    "generated_at": "2026-11-13T11:46:07.491Z",
+    "generated_at": "2026-12-10T19:06:13.577Z",
     "title": null
   },
   "records": [
@@ -10222,6 +10222,153 @@
       "visitor_group": "external",
       "visitors": 916,
       "nights": 1526
+    },
+    {
+      "period": "2026-10",
+      "region": "0",
+      "visitor_group": "total",
+      "visitors": 931,
+      "nights": 1730
+    },
+    {
+      "period": "2026-10",
+      "region": "0",
+      "visitor_group": "local",
+      "visitors": 161,
+      "nights": 212
+    },
+    {
+      "period": "2026-10",
+      "region": "0",
+      "visitor_group": "external",
+      "visitors": 770,
+      "nights": 1518
+    },
+    {
+      "period": "2026-10",
+      "region": "1",
+      "visitor_group": "total",
+      "visitors": 4054,
+      "nights": 20308
+    },
+    {
+      "period": "2026-10",
+      "region": "1",
+      "visitor_group": "local",
+      "visitors": 3263,
+      "nights": 17577
+    },
+    {
+      "period": "2026-10",
+      "region": "1",
+      "visitor_group": "external",
+      "visitors": 791,
+      "nights": 2731
+    },
+    {
+      "period": "2026-10",
+      "region": "2",
+      "visitor_group": "total",
+      "visitors": 3207,
+      "nights": 4070
+    },
+    {
+      "period": "2026-10",
+      "region": "2",
+      "visitor_group": "local",
+      "visitors": 884,
+      "nights": 1171
+    },
+    {
+      "period": "2026-10",
+      "region": "2",
+      "visitor_group": "external",
+      "visitors": 2323,
+      "nights": 2899
+    },
+    {
+      "period": "2026-10",
+      "region": "3",
+      "visitor_group": "total",
+      "visitors": 17967,
+      "nights": 62925
+    },
+    {
+      "period": "2026-10",
+      "region": "3",
+      "visitor_group": "local",
+      "visitors": 8752,
+      "nights": 32577
+    },
+    {
+      "period": "2026-10",
+      "region": "3",
+      "visitor_group": "external",
+      "visitors": 9215,
+      "nights": 30349
+    },
+    {
+      "period": "2026-10",
+      "region": "4",
+      "visitor_group": "total",
+      "visitors": 10327,
+      "nights": 17390
+    },
+    {
+      "period": "2026-10",
+      "region": "4",
+      "visitor_group": "local",
+      "visitors": 2190,
+      "nights": 4032
+    },
+    {
+      "period": "2026-10",
+      "region": "4",
+      "visitor_group": "external",
+      "visitors": 8137,
+      "nights": 13358
+    },
+    {
+      "period": "2026-10",
+      "region": "5",
+      "visitor_group": "total",
+      "visitors": 30531,
+      "nights": 45112
+    },
+    {
+      "period": "2026-10",
+      "region": "5",
+      "visitor_group": "local",
+      "visitors": 10400,
+      "nights": 13611
+    },
+    {
+      "period": "2026-10",
+      "region": "5",
+      "visitor_group": "external",
+      "visitors": 20132,
+      "nights": 31501
+    },
+    {
+      "period": "2026-10",
+      "region": "6",
+      "visitor_group": "total",
+      "visitors": 3467,
+      "nights": 4659
+    },
+    {
+      "period": "2026-10",
+      "region": "6",
+      "visitor_group": "local",
+      "visitors": 2208,
+      "nights": 2913
+    },
+    {
+      "period": "2026-10",
+      "region": "6",
+      "visitor_group": "external",
+      "visitors": 1260,
+      "nights": 1746
     }
   ]
 }
