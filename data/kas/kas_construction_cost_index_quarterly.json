@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "quarterly",
       "first": "2013-Q1",
-      "last": "2026-Q2",
-      "count": 54
+      "last": "2026-Q3",
+      "count": 55
     },
     "fields": [
       {
@@ -70,7 +70,7 @@
       "Seria përfshin vetëm vlerat tremujore TM1–TM4; peshat 'Peshat' përjashtohen sepse përfaqësojnë përqindjen e kostove në total."
     ],
     "id": "kas_construction_cost_index_quarterly",
-    "generated_at": "2026-08-31T10:20:05.271Z",
+    "generated_at": "2026-12-15T23:58:02.992Z",
     "title": null,
     "dimension_hierarchies": {
       "cost_category": [
@@ -2851,6 +2851,56 @@
       "period": "2026-Q2",
       "cost_category": "9",
       "index": 158.4
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "0",
+      "index": 164.6
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "1",
+      "index": 165.4
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "2",
+      "index": 169.3
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "3",
+      "index": 148
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "4",
+      "index": 157.9
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "5",
+      "index": 127.8
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "6",
+      "index": 169.5
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "7",
+      "index": 143.4
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "8",
+      "index": 144.2
+    },
+    {
+      "period": "2026-Q3",
+      "cost_category": "9",
+      "index": 160.7
     }
   ]
 }

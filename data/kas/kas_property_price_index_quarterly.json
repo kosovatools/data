@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "quarterly",
       "first": "2018-Q1",
-      "last": "2026-Q2",
-      "count": 34
+      "last": "2026-Q3",
+      "count": 35
     },
     "fields": [
       {
@@ -27,10 +27,14 @@
       "Vlerat me sufiks '-A' janë 'Mesatarja vjetore' të publikuara nga ASKdata."
     ],
     "id": "kas_property_price_index_quarterly",
-    "generated_at": "2026-11-27T16:07:43.740Z",
+    "generated_at": "2026-12-15T23:58:02.992Z",
     "title": null
   },
   "records": [
+    {
+      "period": "2026-Q3",
+      "index": 133.8
+    },
     {
       "period": "2026-Q2",
       "index": 132.3
