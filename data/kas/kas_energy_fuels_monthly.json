@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "monthly",
       "first": "2022-01",
-      "last": "2026-09",
-      "count": 57
+      "last": "2026-10",
+      "count": 58
     },
     "fields": [
       {
@@ -71,7 +71,7 @@
     ],
     "notes": [],
     "id": "kas_energy_fuels_monthly",
-    "generated_at": "2026-11-18T12:31:52.698Z",
+    "generated_at": "2026-12-16T14:59:41.909Z",
     "title": null
   },
   "records": [
@@ -2125,6 +2125,42 @@
       "export": null,
       "stock": null,
       "ready_for_market": 2515,
+      "fuel": "lng"
+    },
+    {
+      "period": "2026-10",
+      "production": null,
+      "import": 56016,
+      "export": null,
+      "stock": null,
+      "ready_for_market": 56016,
+      "fuel": "diesel"
+    },
+    {
+      "period": "2026-10",
+      "production": null,
+      "import": 5710,
+      "export": null,
+      "stock": null,
+      "ready_for_market": 5710,
+      "fuel": "gasoline"
+    },
+    {
+      "period": "2026-10",
+      "production": null,
+      "import": 640,
+      "export": 100,
+      "stock": null,
+      "ready_for_market": 540,
+      "fuel": "jet"
+    },
+    {
+      "period": "2026-10",
+      "production": null,
+      "import": 2580,
+      "export": null,
+      "stock": null,
+      "ready_for_market": 2580,
       "fuel": "lng"
     }
   ]

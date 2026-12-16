@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "monthly",
       "first": "2022-01",
-      "last": "2026-09",
-      "count": 57
+      "last": "2026-10",
+      "count": 58
     },
     "fields": [
       {
@@ -103,7 +103,7 @@
     ],
     "notes": [],
     "id": "kas_energy_electricity_monthly",
-    "generated_at": "2026-11-18T12:31:52.698Z",
+    "generated_at": "2026-12-16T14:59:41.909Z",
     "title": null
   },
   "records": [
@@ -1075,6 +1075,23 @@
       "high_voltage_consumption_gwh": 8.503,
       "mining_consumption_gwh": 7.555,
       "consumption_total_gwh": 386.103
+    },
+    {
+      "period": "2026-10",
+      "production_gwh": 485.536,
+      "production_thermal_gwh": 421.211,
+      "production_hydro_gwh": 2.086,
+      "production_wind_solar_gwh": 62.239,
+      "import_gwh": 288.525,
+      "export_gwh": 198.98,
+      "gross_available_gwh": 575.08,
+      "household_consumption_gwh": 251.067,
+      "commercial_consumption_gwh": 116.93,
+      "industry_consumption_gwh": 50.113,
+      "public_lighting_consumption_gwh": 4.826,
+      "high_voltage_consumption_gwh": 8.175,
+      "mining_consumption_gwh": 9.664,
+      "consumption_total_gwh": 440.775
     }
   ]
 }

@@ -5,8 +5,8 @@
       "key": "period",
       "granularity": "monthly",
       "first": "2012-01",
-      "last": "2026-07",
-      "count": 175
+      "last": "2026-10",
+      "count": 176
     },
     "fields": [
       {
@@ -40,7 +40,7 @@
     "title": null,
     "notes": [],
     "id": "kas_transport_air_traffic_monthly",
-    "generated_at": "2026-09-24T08:54:35.110Z"
+    "generated_at": "2026-12-16T14:59:41.909Z"
   },
   "records": [
     {
@@ -1092,6 +1092,12 @@
       "passengers_inbound": 288017,
       "passengers_outbound": 187252,
       "flights": 3254
+    },
+    {
+      "period": "2026-10",
+      "passengers_inbound": 195219,
+      "passengers_outbound": 207659,
+      "flights": 2398
     }
   ]
 }
